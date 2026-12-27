@@ -1,0 +1,14 @@
+# ChaoAPI / 无中转站 - Codex CLI Configuration (2026)
+# Place this file at ~/.codex/config.toml
+# Docs: https://chaoapi.com/brand/guide.html | Models: https://chaoapi.com/model-plaza
+
+model_provider = "chaoapi"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+
+[model_providers.chaoapi]
+name = "ChaoAPI"
+base_url = "https://chaoapi.com/v1"
+env_key = "CHAOAPI_API_KEY"
+wire_api = "responses"
+requires_openai_auth = true
